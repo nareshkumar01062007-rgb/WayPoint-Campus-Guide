@@ -17,7 +17,7 @@ int port = Integer.parseInt(
 
 Javalin app = Javalin.create(config -> {
     config.staticFiles.add("/public");
-}).start(port);
+}).start("0.0.0.0", port);
 
 
         app.get("/api/health", ctx -> {
