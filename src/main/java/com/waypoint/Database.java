@@ -1,3 +1,4 @@
+
 package com.waypoint;
 
 import java.sql.Connection;
@@ -10,8 +11,12 @@ public class Database {
         "WAYPOINT_DB_URL",
         "jdbc:mysql://localhost:3306/waypoint"
     );
-    private static final String USER = getEnv("WAYPOINT_DB_USER", "root");
-    private static final String PASSWORD = getEnv("WAYPOINT_DB_PASSWORD", "Naren1012@");
+
+    private static final String USER =
+        getEnv("WAYPOINT_DB_USER", "root");
+
+    private static final String PASSWORD =
+        getEnv("WAYPOINT_DB_PASSWORD", "");
 
     private static String getEnv(String name, String fallback) {
         String value = System.getenv(name);
